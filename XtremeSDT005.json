@@ -1,0 +1,20 @@
+{
+  "name": "SDT Token List",
+  "logoURI": "https://static.tronscan.org/production/upload/logo/new/TMP5bNSRKcKRwRQVxRtTVw4g9Zhdq7LeKs.png",
+  "timestamp": 1694869384000,
+  "tokens": [
+    {
+      "chainId": 1,
+      "address": "TMP5bNSRKcKRwRQVxRtTVw4g9Zhdq7LeKs", 
+      "name": "Xtreme SDT",
+      "symbol": "xxSDT",
+      "decimals": 6,
+      "logoURI": "https://static.tronscan.org/production/upload/logo/new/TMP5bNSRKcKRwRQVxRtTVw4g9Zhdq7LeKs.png"
+    }
+  ],
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  }
+}
